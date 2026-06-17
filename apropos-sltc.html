@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="À propos de SLTC INTER SARL. Découvrez notre histoire, notre mission et notre expertise en BTP, logistique et génie civil au Bénin depuis plus de 15 ans.">
+    <meta name="keywords" content="SLTC INTER, à propos, expertise BTP, équipe logistique, entreprise construction Bénin, historique, valeurs">
+    <meta name="author" content="SLTC INTER SARL">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#2563eb">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" type="image/png" href="lOGO-SLTC.png">
+    <link rel="canonical" href="https://sltcinter.com/apropos-sltc.html">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="À Propos | SLTC INTER SARL - Expert BTP & Logistique">
+    <meta property="og:description" content="Découvrez l'histoire et l'expertise de SLTC INTER SARL, leader en solutions BTP et logistique au Bénin.">
+    <meta property="og:url" content="https://sltcinter.com/apropos-sltc.html">
+    <meta property="og:image" content="https://sltcinter.com/lOGO-SLTC.png">
+    <meta property="og:image:alt" content="SLTC INTER SARL - Expert en BTP et logistique">
+    <meta property="og:locale" content="fr_BJ">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="À Propos | SLTC INTER SARL">
+    <meta name="twitter:description" content="Leader en expertise BTP et logistique au Bénin.">
+    <meta name="twitter:image" content="https://sltcinter.com/lOGO-SLTC.png">
+    <meta name="twitter:image:alt" content="SLTC INTER SARL - Expert en BTP et logistique">
+    
+    <title>À Propos | SLTC INTER SARL - Notre Histoire & Expertise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+        
+        :root {
+            --sltc-blue: #2563eb;
+            --sltc-dark: #0f172a;
+            --sltc-gold: #d4af37;
+            --sltc-gold-light: #e8d5a8;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        .gradient-text {
+            background: linear-gradient(to right, #60a5fa, #2563eb, #1d4ed8);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientMove 3s linear infinite;
+        }
+
+        @keyframes gradientMove {
+            to { background-position: 200% center; }
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 25px 50px -12px rgba(37, 99, 235, 0.2);
+        }
+
+        /* Petit tiret or en bas */
+        .card-hover::after {
+            content: '';
+            position: absolute;
+            bottom: 8px;
+            left: 8px;
+            width: 0;
+            height: 1px;
+            background: #d4af37;
+            transition: width 0.3s ease;
+        }
+
+        .card-hover:hover::after {
+            width: 20px;
+        }
+
+        .whatsapp-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-btn:hover {
+            transform: scale(1.1);
+            background-color: #128c7e;
+        }
+
+        .whatsapp-btn::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background-color: #25d366;
+            opacity: 0.7;
+            animation: pulse-whatsapp 2s infinite;
+            z-index: -1;
+        }
+
+        @keyframes pulse-whatsapp {
+            0% { transform: scale(1); opacity: 0.7; }
+            100% { transform: scale(1.6); opacity: 0; }
+        }
+
+        /* Animation pulse pour CTA */
+        @keyframes ctaPulse {
+            0% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(37, 99, 235, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+        }
+
+        .cta-primary {
+            animation: ctaPulse 2s infinite;
+        }
+
+        /* Divider visual subtile */
+        .section-divider {
+            height: 60px;
+            background: linear-gradient(to bottom, transparent, rgba(212, 175, 55, 0.08), transparent);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .section-divider::before {
+            content: '';
+            width: 2px;
+            height: 12px;
+            background: #d4af37;
+            border-radius: 1px;
+        }
+
+        .logo-img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            transition: all 0.3s ease;
+        }
+
+        .logo-scrolled {
+            filter: brightness(0.8) contrast(1.2);
+        }
+
+        .bg-construction {
+            background-color: var(--sltc-dark);
+            background-image: linear-gradient(rgba(15, 23, 42, 0.8), rgba(15, 23, 42, 0.8)), url('hero-bg.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .floating {
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+
+        .stat-number {
+            font-size: 3rem;
+            font-weight: 900;
+            color: #2563eb;
+        }
+
+        .team-member {
+            transition: all 0.3s ease;
+        }
+
+        .team-member:hover img {
+            transform: scale(1.05);
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 4px;
+            height: 100%;
+            background: linear-gradient(to bottom, #2563eb, #dbeafe);
+        }
+
+        .timeline-item {
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .timeline-item:nth-child(odd) {
+            text-align: right;
+            padding-right: 52%;
+        }
+
+        .timeline-item:nth-child(even) {
+            text-align: left;
+            padding-left: 52%;
+        }
+
+        .timeline-dot {
+            position: absolute;
+            left: 50%;
+            top: 0;
+            transform: translateX(-50%);
+            width: 20px;
+            height: 20px;
+            background: white;
+            border: 4px solid #2563eb;
+            border-radius: 50%;
+            z-index: 10;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        @media (max-width: 768px) {
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item:nth-child(odd),
+            .timeline-item:nth-child(even) {
+                text-align: left;
+                padding-left: 70px;
+                padding-right: 0;
+            }
+
+            .timeline-dot {
+                left: 20px;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+    <!-- Bouton WhatsApp Flottant -->
+    <a href="https://wa.me/2290196748941" target="_blank" class="whatsapp-btn" aria-label="Contactez-nous sur WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-500 bg-transparent py-6">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center bg-white/10 backdrop-blur-lg rounded-2xl px-6 py-3 border border-white/20 shadow-lg transition-all duration-500" id="navContainer">
+                <div class="flex items-center space-x-3">
+                    <a href="sltcinter.html" class="flex items-center space-x-3">
+                        <img src="lOGO-SLTC.png" alt="SLTC INTER Logo" class="logo-img rounded-lg" id="navLogo">
+                        <span class="text-xl font-black text-white" id="navTitle"><span class="text-blue-400">SLTC INTER</span> SARL</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 font-bold text-xs uppercase tracking-widest text-white" id="navLinks">
+                    <a href="sltcinter.html" class="hover:text-blue-400 transition">Accueil</a>
+                    <a href="engins-sltc.html" class="hover:text-blue-400 transition">Engins</a>
+                    <a href="services-sltc.html" class="hover:text-blue-400 transition">Services</a>
+                    <a href="realisations-sltc.html" class="hover:text-blue-400 transition">Réalisations</a>
+                    <a href="apropos-sltc.html" class="text-blue-400">À propos</a>
+                    <a href="sltcinter.html#contact" class="bg-blue-600 text-white px-5 py-2 rounded-xl hover:bg-blue-700 transition-all transform hover:scale-105">Contact</a>
+                </div>
+                </div>
+                <button class="md:hidden text-white text-2xl">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="bg-construction text-white min-h-[60vh] flex items-center relative overflow-hidden pt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="max-w-3xl">
+                <div data-aos="fade-down" class="inline-block px-4 py-1 bg-blue-600/30 border border-blue-500/50 rounded-full mb-6">
+                    <span class="text-[10px] font-bold uppercase tracking-widest text-blue-200">Notre Histoire</span>
+                </div>
+                <h1 data-aos="fade-right" data-aos-delay="200" class="text-4xl md:text-6xl font-black mb-8 leading-[1.1]">
+                    Qui sommes <span class="gradient-text">nous ?</span>
+                </h1>
+                <p data-aos="fade-up" data-aos-delay="400" class="text-lg text-blue-100 mb-10 leading-relaxed">
+                    SLTC INTER SARL : une entreprise de confiance fondée sur l'expertise, l'innovation et l'engagement envers nos clients.
+                </p>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 floating">
+            <div class="w-1 h-12 bg-gradient-to-b from-blue-600 to-transparent rounded-full"></div>
+        </div>
+    </header>
+
+    <!-- À Propos Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div data-aos="fade-right">
+                    <h2 class="text-4xl md:text-5xl font-black mb-6">Qui est <span class="text-blue-600">SLTC INTER SARL ?</span></h2>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        Des solutions fiables pour vos projets de chantier et d'activités commerciales. Fondée au Bénin, SLTC INTER SARL accompagne ses clients dans des domaines clés : logistique, travaux et commerce international. Nous nous engageons à fournir des services de haute qualité avec des équipes compétentes et un matériel moderne pour répondre à vos besoins spécifiques.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-blue-600 flex items-center justify-center mt-1 flex-shrink-0">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Qualité garantie sur tous les projets</span>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-blue-600 flex items-center justify-center mt-1 flex-shrink-0">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Respect des délais et des budgets</span>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="w-6 h-6 rounded-full bg-blue-600 flex items-center justify-center mt-1 flex-shrink-0">
+                                <i class="fas fa-check text-white text-sm"></i>
+                            </div>
+                            <span class="text-gray-700">Sécurité et conformité aux normes</span>
+                        </div>
+                    </div>
+                </div>
+                <div data-aos="fade-left" class="rounded-2xl overflow-hidden shadow-xl">
+                    <img src="lOGO-SLTC.png" alt="Équipe SLTC INTER SARL" class="w-full h-96 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Valeurs Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Nos <span class="text-blue-600">Valeurs</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Les principes qui guident nos actions quotidiennement</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div data-aos="fade-up" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-3xl mb-6">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Fiabilité</h3>
+                    <p class="text-gray-600 text-sm">Des services exécutés avec rigueur et professionnalisme.</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-3xl mb-6">
+                        <i class="fas fa-lightbulb"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Innovation</h3>
+                    <p class="text-gray-600 text-sm">Des solutions modernes pour répondre à vos besoins.</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100">
+                    <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-3xl mb-6">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3 class="text-xl font-black mb-4">Engagement</h3>
+                    <p class="text-gray-600 text-sm">Un partenaire à vos côtés pour chaque étape de vos projets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div data-aos="fade-up" class="text-center">
+                    <div class="stat-number">15+</div>
+                    <p class="text-gray-600 font-bold">Années d'Expérience</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="100" class="text-center">
+                    <div class="stat-number">500+</div>
+                    <p class="text-gray-600 font-bold">Projets Réalisés</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="200" class="text-center">
+                    <div class="stat-number">50+</div>
+                    <p class="text-gray-600 font-bold">Engins Disponibles</p>
+                </div>
+                <div data-aos="fade-up" data-aos-delay="300" class="text-center">
+                    <div class="stat-number">99%</div>
+                    <p class="text-gray-600 font-bold">Satisfaction Client</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline - Notre Histoire -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Divider -->
+            <div class="section-divider mb-12"></div>
+            
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Notre <span class="text-blue-600">Histoire</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Une trajectoire marquée par la croissance et l'innovation</p>
+            </div>
+
+            <div class="timeline">
+                <div data-aos="fade-up" class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="text-lg font-black text-blue-600 mb-2">2010 - Fondation</h3>
+                        <p class="text-gray-600">SLTC INTER SARL est fondée avec pour objectif de fournir des solutions logistiques de qualité au Bénin.</p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="text-lg font-black text-blue-600 mb-2">2014 - Expansion</h3>
+                        <p class="text-gray-600">Élargissement du parc d'engins et diversification des services vers le BTP et le génie civil.</p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="text-lg font-black text-blue-600 mb-2">2018 - Certifications</h3>
+                        <p class="text-gray-600">Obtention des certifications internationaleset renforcement des standards de qualité.</p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="text-lg font-black text-blue-600 mb-2">2021 - International</h3>
+                        <p class="text-gray-600">Expansion vers le courtage international d'équipements spécialisés et ouverture de nouveaux marchés.</p>
+                    </div>
+                </div>
+
+                <div data-aos="fade-up" class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3 class="text-lg font-black text-blue-600 mb-2">2025 - Transformation Digitale</h3>
+                        <p class="text-gray-600">Modernisation de nos outils digitaux et amélioration de nos services clients pour la meilleure expérience.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Notre <span class="text-blue-600">Équipe</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Des professionnels passionnés au service de votre réussite</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div data-aos="fade-up" class="team-member text-center">
+                    <div class="mb-6 overflow-hidden rounded-2xl h-64 bg-gray-200">
+                        <img src="lOGO-SLTC.png" alt="Directeur Général" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-black mb-2">Directeur Général</h3>
+                    <p class="text-blue-600 font-bold mb-4">Gestion & Stratégie</p>
+                    <p class="text-gray-600 text-sm">Leader visionnaire avec 20+ ans d'expérience dans le secteur BTP.</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100" class="team-member text-center">
+                    <div class="mb-6 overflow-hidden rounded-2xl h-64 bg-gray-200">
+                        <img src="lOGO-SLTC.png" alt="Directeur Opérationnel" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-black mb-2">Directeur Opérationnel</h3>
+                    <p class="text-blue-600 font-bold mb-4">Logistique & Engins</p>
+                    <p class="text-gray-600 text-sm">Spécialiste en gestion d'équipements et optimisation logistique.</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200" class="team-member text-center">
+                    <div class="mb-6 overflow-hidden rounded-2xl h-64 bg-gray-200">
+                        <img src="lOGO-SLTC.png" alt="Directeur Commercial" class="w-full h-full object-cover">
+                    </div>
+                    <h3 class="text-xl font-black mb-2">Directeur Commercial</h3>
+                    <p class="text-blue-600 font-bold mb-4">Développement & Relations</p>
+                    <p class="text-gray-600 text-sm">Expert en relation client et développement commercial stratégique.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-4">Certifications &<span class="text-blue-600"> Accréditations</span></h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Nos engagements envers l'excellence et la conformité</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div data-aos="fade-up" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-4xl mb-6 mx-auto">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3 class="text-lg font-black mb-3">ISO 9001</h3>
+                    <p class="text-gray-600 text-sm">Certification de système de gestion de la qualité</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="100" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-4xl mb-6 mx-auto">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="text-lg font-black mb-3">OHSAS 18001</h3>
+                    <p class="text-gray-600 text-sm">Certification de santé et sécurité au travail</p>
+                </div>
+
+                <div data-aos="fade-up" data-aos-delay="200" class="card-hover p-8 bg-white rounded-2xl shadow-sm border border-gray-100 text-center">
+                    <div class="w-20 h-20 bg-blue-100 rounded-2xl flex items-center justify-center text-blue-600 text-4xl mb-6 mx-auto">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h3 class="text-lg font-black mb-3">ISO 14001</h3>
+                    <p class="text-gray-600 text-sm">Certification de gestion environnementale</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-blue-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+            <h2 class="text-4xl md:text-5xl font-black mb-8">Prêt à Travailler Ensemble ?</h2>
+            <p class="text-lg mb-10 max-w-2xl mx-auto">Rejoignez les centaines de clients satisfaits qui nous font confiance pour leurs projets.</p>
+            <a href="https://wa.me/2290196748941" target="_blank" class="inline-flex items-center bg-white text-blue-600 font-black px-10 py-4 rounded-xl hover:bg-gray-100 transition shadow-lg gap-2">
+                <i class="fab fa-whatsapp text-xl"></i> NOUS CONTACTER
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-12 mb-16 border-b border-gray-800 pb-16">
+                <div>
+                    <div class="flex items-center space-x-3 mb-8">
+                        <img src="lOGO-SLTC.png" alt="SLTC INTER SARL Logo" class="logo-img rounded-lg">
+                        <span class="text-2xl font-black"><span class="text-blue-500">SLTC INTER</span> SARL</span>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">Expertise reconnue dans le domaine du BTP et de la logistique au Bénin et à l'international.</p>
+                </div>
+                <div class="flex flex-col space-y-4">
+                    <h4 class="text-lg font-bold mb-4 uppercase tracking-widest text-blue-500">Navigation</h4>
+                    <a href="sltcinter.html" class="text-gray-400 hover:text-white transition">Accueil</a>
+                    <a href="engins-sltc.html" class="text-gray-400 hover:text-white transition">Engins</a>
+                    <a href="services-sltc.html" class="text-gray-400 hover:text-white transition">Services</a>
+                    <a href="realisations-sltc.html" class="text-gray-400 hover:text-white transition">Réalisations</a>
+                    <a href="apropos-sltc.html" class="text-blue-400">À propos</a>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-8 uppercase tracking-widest text-blue-500">Suivez-nous</h4>
+                    <div class="flex space-x-4">
+                        <a href="https://www.facebook.com/profile.php?id=100092304769416" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition duration-300">
+                            <i class="fab fa-facebook-f text-xl"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/company/sltc-inter-sarl/" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-blue-600 transition duration-300">
+                            <i class="fab fa-linkedin-in text-xl"></i>
+                        </a>
+                        <a href="#" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-pink-600 transition duration-300">
+                            <i class="fab fa-instagram text-xl"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@sltcinter" target="_blank" class="w-12 h-12 bg-gray-800 rounded-xl flex items-center justify-center hover:bg-black transition duration-300">
+                            <i class="fab fa-tiktok text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center text-gray-500">
+                <p class="text-xs tracking-[0.3em] uppercase font-bold">© 2025 SLTC INTER SARL | Expertise & Fiabilité</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Schema.org Structured Data for Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "SLTC INTER SARL",
+      "url": "https://sltcinter.com",
+      "logo": "https://sltcinter.com/lOGO-SLTC.png",
+      "description": "Expert en location d'engins de TP, services BTP et logistique au Bénin",
+      "foundingDate": "2010",
+      "areaServed": "BJ",
+      "telephone": "+229 01 96 74 89 41",
+      "email": "sltcinter20@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Kouhounou",
+        "addressLocality": "Cotonou",
+        "addressCountry": "BJ"
+      },
+      "contact": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Service",
+        "telephone": "+229 01 96 74 89 41"
+      },
+      "sameAs": [
+        "https://www.facebook.com/profile.php?id=100092304769416",
+        "https://www.linkedin.com/company/sltc-inter-sarl/"
+      ],
+      "knowsAbout": [
+        "BTP",
+        "Logistique",
+        "Génie Civil",
+        "Location d'engins",
+        "Terrassement",
+        "Construction"
+      ]
+    }
+    </script>
+    
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Navbar scroll logic
+        window.addEventListener('scroll', () => {
+            const nav = document.getElementById('navbar');
+            const container = document.getElementById('navContainer');
+            const logo = document.getElementById('navLogo');
+            const title = document.getElementById('navTitle');
+            const links = document.getElementById('navLinks');
+
+            if (window.scrollY > 50) {
+                nav.classList.replace('py-6', 'py-3');
+                container.classList.replace('bg-white/10', 'bg-white');
+                container.classList.add('shadow-xl');
+                logo.classList.add('logo-scrolled');
+                title.classList.replace('text-white', 'text-gray-900');
+                links.classList.replace('text-white', 'text-gray-600');
+            } else {
+                nav.classList.replace('py-3', 'py-6');
+                container.classList.replace('bg-white', 'bg-white/10');
+                container.classList.remove('shadow-xl');
+                logo.classList.remove('logo-scrolled');
+                title.classList.replace('text-gray-900', 'text-white');
+                links.classList.replace('text-gray-600', 'text-white');
+            }
+        });
+    </script>
+</body>
+</html>

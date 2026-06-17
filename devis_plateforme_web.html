@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devis - Plateforme Web SLTC INTER SARL</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #2563eb;
+            padding-bottom: 20px;
+        }
+        
+        .company-info h1 {
+            color: #2563eb;
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        
+        .company-info p {
+            color: #666;
+            font-size: 14px;
+            margin: 3px 0;
+        }
+        
+        .devis-title {
+            text-align: right;
+        }
+        
+        .devis-title h2 {
+            font-size: 24px;
+            color: #0f172a;
+            margin-bottom: 5px;
+        }
+        
+        .devis-number {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+        
+        .devis-date {
+            color: #666;
+            font-size: 13px;
+        }
+        
+        .client-info {
+            margin-bottom: 30px;
+            padding: 15px;
+            background-color: #f9fafb;
+            border-left: 4px solid #2563eb;
+        }
+        
+        .client-info h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        
+        .client-info p {
+            margin: 3px 0;
+            font-size: 14px;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        
+        thead {
+            background-color: #2563eb;
+            color: white;
+        }
+        
+        th {
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 14px;
+        }
+        
+        td {
+            padding: 15px;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+        
+        tbody tr:hover {
+            background-color: #f9fafb;
+        }
+        
+        .description {
+            color: #4b5563;
+            font-size: 13px;
+        }
+        
+        .amount {
+            text-align: right;
+            font-weight: 600;
+            color: #0f172a;
+        }
+        
+        .totals {
+            margin-left: auto;
+            width: 350px;
+            margin-bottom: 30px;
+        }
+        
+        .total-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            font-size: 14px;
+        }
+        
+        .total-row.subtotal {
+            font-weight: 600;
+            color: #4b5563;
+        }
+        
+        .total-row.tva {
+            font-weight: 600;
+            color: #4b5563;
+        }
+        
+        .total-row.grand-total {
+            background-color: #2563eb;
+            color: white;
+            padding: 15px;
+            margin: 10px -15px 0 -15px;
+            border: none;
+            font-size: 16px;
+            font-weight: 700;
+        }
+        
+        .notes {
+            background-color: #fef3c7;
+            border-left: 4px solid #d4af37;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+        
+        .notes h4 {
+            color: #92400e;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .notes ul {
+            margin-left: 20px;
+            color: #78350f;
+            font-size: 13px;
+        }
+        
+        .notes li {
+            margin: 5px 0;
+        }
+        
+        .conditions {
+            background-color: #eff6ff;
+            border-left: 4px solid #2563eb;
+            padding: 15px;
+            margin-bottom: 30px;
+            border-radius: 4px;
+        }
+        
+        .conditions h4 {
+            color: #1e40af;
+            margin-bottom: 8px;
+            font-size: 14px;
+        }
+        
+        .conditions ul {
+            margin-left: 20px;
+            color: #1e3a8a;
+            font-size: 13px;
+        }
+        
+        .conditions li {
+            margin: 5px 0;
+        }
+        
+        .footer {
+            border-top: 3px solid #2563eb;
+            padding-top: 20px;
+            text-align: center;
+            color: #666;
+            font-size: 12px;
+            margin-top: 30px;
+        }
+        
+        .footer p {
+            margin: 5px 0;
+        }
+        
+        .signature-section {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+        
+        .signature-block {
+            width: 45%;
+            text-align: center;
+        }
+        
+        .signature-block h5 {
+            color: #0f172a;
+            margin-top: 50px;
+            font-size: 12px;
+            border-top: 1px solid #333;
+            padding-top: 10px;
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            background-color: #dcfce7;
+            color: #166534;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            margin-top: 10px;
+        }
+        
+        @media print {
+            body {
+                background-color: white;
+            }
+            .container {
+                box-shadow: none;
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="company-info">
+                <h1>SLTC INTER SARL</h1>
+                <p><strong>Secteur :</strong> BTP, Logistique & Génie Civil</p>
+                <p><strong>Localisation :</strong> Bénin</p>
+                <p><strong>Spécialité :</strong> Location d'engins de TP & Services logistiques</p>
+            </div>
+            <div class="devis-title">
+                <h2>DEVIS</h2>
+                <div class="devis-number">N° DEV-2026-001</div>
+                <div class="devis-date">Date: 26 Janvier 2026</div>
+                <div class="devis-date">Validité: 30 jours</div>
+                <div class="status-badge">EN COURS</div>
+            </div>
+        </div>
+        
+        <div class="client-info">
+            <h3>CLIENT / DEMANDEUR</h3>
+            <p><strong>Entreprise :</strong> SLTC INTER SARL</p>
+            <p><strong>Type de projet :</strong> Création et mise en ligne plateforme web professionnelle</p>
+            <p><strong>Objectif :</strong> Présenter les services BTP, logistique et réalisations de l'entreprise</p>
+        </div>
+        
+        <h3 style="color: #2563eb; margin-bottom: 15px; font-size: 16px;">Détail des services et coûts</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th style="width: 40%;">Description du service</th>
+                    <th style="width: 25%;">Détails</th>
+                    <th style="width: 15%;">Quantité</th>
+                    <th style="width: 20%;">Montant (€)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <strong>1. Achat du nom de domaine</strong>
+                        <div class="description">Domaine .com premium (sltcinter.com)</div>
+                    </td>
+                    <td>1 an d'hébergement du domaine</td>
+                    <td>1</td>
+                    <td class="amount">18,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>2. Hébergement web (1ère année)</strong>
+                        <div class="description">Serveur web professionnel avec certificat SSL</div>
+                    </td>
+                    <td>Hébergement avec bande passante illimitée</td>
+                    <td>12 mois</td>
+                    <td class="amount">120,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>3. Développement et design web</strong>
+                        <div class="description">Création 5 pages HTML (Accueil, Services, À propos, Réalisations, Contact)</div>
+                    </td>
+                    <td>Design responsive Tailwind CSS</td>
+                    <td>5 pages</td>
+                    <td class="amount">1 500,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>4. Intégration animations et UX</strong>
+                        <div class="description">Animations AOS, gradients, hover effects, icônes FontAwesome</div>
+                    </td>
+                    <td>Expérience utilisateur optimisée</td>
+                    <td>1</td>
+                    <td class="amount">500,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>5. SEO et balises META</strong>
+                        <div class="description">Optimisation SEO, Open Graph, Twitter Cards, sitemap.xml</div>
+                    </td>
+                    <td>Référencement naturel et partage réseaux sociaux</td>
+                    <td>1</td>
+                    <td class="amount">400,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>6. Galerie d'images et média</strong>
+                        <div class="description">Organisation et intégration des images de réalisations</div>
+                    </td>
+                    <td>Optimisation des images pour le web</td>
+                    <td>1</td>
+                    <td class="amount">300,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>7. Intégration WhatsApp Business</strong>
+                        <div class="description">Bouton WhatsApp flottant pour contact client</div>
+                    </td>
+                    <td>Lien direct avec numéro d'affaires</td>
+                    <td>1</td>
+                    <td class="amount">150,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>8. Mise en production et tests</strong>
+                        <div class="description">Tests de compatibilité, upload sur serveur, vérifications finales</div>
+                    </td>
+                    <td>Déploiement et validation</td>
+                    <td>1</td>
+                    <td class="amount">250,00</td>
+                </tr>
+                
+                <tr>
+                    <td>
+                        <strong>9. Formation et documentation</strong>
+                        <div class="description">Formation basic à la gestion du contenu et maintenance simple</div>
+                    </td>
+                    <td>Documentation et support initial 1 mois</td>
+                    <td>1</td>
+                    <td class="amount">200,00</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="totals">
+            <div class="total-row subtotal">
+                <span>Sous-total HT:</span>
+                <span>3 438,00 €</span>
+            </div>
+            <div class="total-row tva">
+                <span>TVA (20%):</span>
+                <span>687,60 €</span>
+            </div>
+            <div class="total-row grand-total">
+                <span>MONTANT TOTAL TTC:</span>
+                <span>4 125,60 €</span>
+            </div>
+        </div>
+        
+        <div class="notes">
+            <h4>📋 NOTES IMPORTANTES</h4>
+            <ul>
+                <li><strong>Frais de domaine inclus :</strong> Le coût d'achat initial du domaine .com (18€) est inclus dans ce devis</li>
+                <li><strong>Renouvellement annuel :</strong> À partir de la 2ème année, budget annuel d'environ 140€ pour domaine + hébergement</li>
+                <li><strong>Certificat SSL gratuit :</strong> Certificat HTTPS inclus pour la sécurité du site</li>
+                <li><strong>Email professionnel :</strong> Possibilité d'ajouter 1-2 adresses email professionnelles (ex: contact@sltcinter.com)</li>
+                <li><strong>Site responsive :</strong> Le site s'adapte à tous les appareils (desktop, tablette, mobile)</li>
+                <li><strong>Performance optimisée :</strong> Temps de chargement rapide grâce à Tailwind CSS et optimisations</li>
+            </ul>
+        </div>
+        
+        <div class="conditions">
+            <h4>✓ CONDITIONS DE PAIEMENT ET DÉLAIS</h4>
+            <ul>
+                <li><strong>Délai de réalisation :</strong> 2-3 semaines après validation du devis et des contenus</li>
+                <li><strong>Modalités de paiement :</strong> 50% à la signature, 50% à la mise en ligne</li>
+                <li><strong>Révisions incluses :</strong> 2 séries de modifications gratuites pendant la phase de développement</li>
+                <li><strong>Valabilité du devis :</strong> 30 jours à partir de la date d'émission</li>
+                <li><strong>Support post-mise en ligne :</strong> Support technique gratuit pendant 1 mois</li>
+                <li><strong>Maintenance annuelle optionnelle :</strong> Pack maintenance annuel disponible (300€/an)</li>
+            </ul>
+        </div>
+        
+        <div style="background-color: #f3f4f6; padding: 15px; border-radius: 4px; margin-bottom: 20px;">
+            <h4 style="color: #1f2937; margin-bottom: 10px; font-size: 14px;">📊 SERVICES INCLUS DANS LE DEVIS</h4>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px; font-size: 13px;">
+                <div>
+                    <p>✓ Design responsive moderne</p>
+                    <p>✓ Navigation fluide et ergonomique</p>
+                    <p>✓ Page d'accueil attractive</p>
+                    <p>✓ Galerie de réalisations</p>
+                    <p>✓ Page services détaillés</p>
+                </div>
+                <div>
+                    <p>✓ Page à propos de l'entreprise</p>
+                    <p>✓ Formulaire de contact WhatsApp</p>
+                    <p>✓ Optimisé SEO et moteurs recherche</p>
+                    <p>✓ Certificat SSL/HTTPS</p>
+                    <p>✓ Sitemap et robots.txt</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="signature-section">
+            <div class="signature-block">
+                <h5>Proposé par:<br>Agence Web / Développement</h5>
+            </div>
+            <div class="signature-block">
+                <h5>À accepter avant:<br>25 Février 2026</h5>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p><strong>Pour toute question ou modification de ce devis, veuillez nous contacter.</strong></p>
+            <p>Ce devis est une proposition commerciale non contractuelle. Toute acceptation donne lieu à l'établissement d'une facture et d'un contrat de prestations.</p>
+            <p style="margin-top: 15px; color: #999;">Devis généré le 26/01/2026 - SLTC INTER SARL</p>
+        </div>
+    </div>
+</body>
+</html>
